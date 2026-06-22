@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.matiasbolzan.farmaciasturnoolavarria",
+      "sha256_cert_fingerprints": [
+        "BA:70:F7:B3:D1:12:BE:79:0C:4C:C4:45:38:65:7A:EB:C4:72:F2:E0:E1:D5:D9:56:C5:C8:D4:A9:D6:1E:75:B7"
+      ]
+    }
+  }
+]
